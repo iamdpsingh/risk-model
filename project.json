@@ -26,7 +26,9 @@
   "first_task": "Define a versioned position/price/FX snapshot contract and implement exact exposure plus historical VaR/ES reference cases with explicit missingness, permission and cutoff tests.",
   "remote_url": "https://github.com/iamdpsingh/risk-model",
   "local_path": "/Volumes/Work/Data Engineer Projects/YANTRIKA/risk-model",
-  "implementation_status": "NOT_STARTED",
+  "implementation_status": "IN_PROGRESS",
   "integration_status": "PLANNED",
-  "plan": "docs/planning/standalone-quant-projects.md#qsp-04"
+  "plan": "docs/planning/standalone-quant-projects.md#qsp-04",
+  "component_id": 95,
+  "runtime_milestone": "OFFLINE_DOMAIN_AND_WORKSPACE"
 }

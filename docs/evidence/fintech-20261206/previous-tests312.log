@@ -1,0 +1,16 @@
+.......................................................................  [100%]
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.12.12-final-0 _______________
+
+Name                          Stmts   Miss  Cover   Missing
+-----------------------------------------------------------
+src/risk_model/__init__.py        1      0   100%
+src/risk_model/__main__.py        2      2     0%   1-3
+src/risk_model/boundary.py      184     10    95%   33-34, 47, 55-57, 79, 81, 181, 282
+src/risk_model/engine.py        206     15    93%   78, 91, 138-139, 152, 162, 177, 181, 183, 195, 202, 206, 252, 304, 318
+src/risk_model/workspace.py     332     27    92%   67, 97, 100, 125, 213, 237, 241, 255, 258-260, 262, 277, 307, 321, 324-352, 505, 507, 527
+-----------------------------------------------------------
+TOTAL                           725     54    93%
+Coverage JSON written to file .local/fintech-coverage312.json
+Required test coverage of 90% reached. Total coverage: 92.55%
+71 passed in 1.23s
