@@ -1,0 +1,73 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "base_currency": {
+      "pattern": "^[A-Z]{3}$",
+      "title": "Base Currency",
+      "type": "string"
+    },
+    "confidence": {
+      "default": "0.95",
+      "ge": 0,
+      "gt": 0,
+      "le": 1,
+      "lt": 1,
+      "title": "Confidence",
+      "type": "string"
+    },
+    "minimum_observations": {
+      "default": 30,
+      "maximum": 5000,
+      "minimum": 2,
+      "title": "Minimum Observations",
+      "type": "integer"
+    },
+    "periods_per_year": {
+      "default": 252,
+      "maximum": 8784,
+      "minimum": 1,
+      "title": "Periods Per Year",
+      "type": "integer"
+    },
+    "covariance_shrinkage": {
+      "default": "0.25",
+      "ge": 0,
+      "le": 1,
+      "title": "Covariance Shrinkage",
+      "type": "string"
+    },
+    "max_mark_age_seconds": {
+      "default": 86400,
+      "maximum": 2678400,
+      "minimum": 0,
+      "title": "Max Mark Age Seconds",
+      "type": "integer"
+    },
+    "mc_paths": {
+      "default": 0,
+      "maximum": 100000,
+      "minimum": 0,
+      "title": "Mc Paths",
+      "type": "integer"
+    },
+    "horizon_periods": {
+      "default": 1,
+      "maximum": 252,
+      "minimum": 1,
+      "title": "Horizon Periods",
+      "type": "integer"
+    },
+    "seed": {
+      "default": 7,
+      "maximum": 2147483647,
+      "minimum": 0,
+      "title": "Seed",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "base_currency"
+  ],
+  "title": "Options",
+  "type": "object"
+}

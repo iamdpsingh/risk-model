@@ -1,6 +1,6 @@
 # Proposed contracts - Risk Model
 
-Status: DRAFT, no executable SDK/API/schema adopted yet. Runtime implementation is NOT STARTED.
+Status: full product contract direction retained; the supported local v1 subset is adopted and documented in RUNTIME.md. Unsupported planned capabilities remain tracked gaps.
 
 Inputs: Timestamped reconciled cash/positions/valuations, currency/FX conventions, source/entitlement snapshots, historical factor/return panels, liquidity/concentration mappings and explicit scenario/horizon/confidence/calibration assumptions.
 

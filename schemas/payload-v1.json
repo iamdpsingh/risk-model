@@ -1,0 +1,257 @@
+{
+  "$defs": {
+    "Cash": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "cash",
+          "title": "Kind",
+          "type": "string"
+        },
+        "account": {
+          "maxLength": 120,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]*$",
+          "title": "Account",
+          "type": "string"
+        },
+        "currency": {
+          "pattern": "^[A-Z]{3}$",
+          "title": "Currency",
+          "type": "string"
+        },
+        "amount": {
+          "title": "Amount",
+          "type": "string"
+        },
+        "fx_base_per_local": {
+          "gt": 0,
+          "title": "Fx Base Per Local",
+          "type": "string"
+        },
+        "fx_at": {
+          "title": "Fx At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "account",
+        "currency",
+        "amount",
+        "fx_base_per_local",
+        "fx_at"
+      ],
+      "title": "Cash",
+      "type": "object"
+    },
+    "History": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "returns",
+          "title": "Kind",
+          "type": "string"
+        },
+        "base_currency": {
+          "pattern": "^[A-Z]{3}$",
+          "title": "Base Currency",
+          "type": "string"
+        },
+        "return_basis": {
+          "const": "base_currency_total_return",
+          "title": "Return Basis",
+          "type": "string"
+        },
+        "instrument": {
+          "maxLength": 120,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]*$",
+          "title": "Instrument",
+          "type": "string"
+        },
+        "observations": {
+          "items": {
+            "$ref": "#/$defs/Observation"
+          },
+          "maxItems": 10000,
+          "minItems": 2,
+          "title": "Observations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "kind",
+        "base_currency",
+        "return_basis",
+        "instrument",
+        "observations"
+      ],
+      "title": "History",
+      "type": "object"
+    },
+    "Observation": {
+      "additionalProperties": false,
+      "properties": {
+        "start_at": {
+          "title": "Start At",
+          "type": "string"
+        },
+        "end_at": {
+          "title": "End At",
+          "type": "string"
+        },
+        "simple_return": {
+          "ge": -1,
+          "le": 100,
+          "title": "Simple Return",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start_at",
+        "end_at",
+        "simple_return"
+      ],
+      "title": "Observation",
+      "type": "object"
+    },
+    "Position": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "position",
+          "title": "Kind",
+          "type": "string"
+        },
+        "instrument": {
+          "maxLength": 120,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]*$",
+          "title": "Instrument",
+          "type": "string"
+        },
+        "currency": {
+          "pattern": "^[A-Z]{3}$",
+          "title": "Currency",
+          "type": "string"
+        },
+        "quantity": {
+          "title": "Quantity",
+          "type": "string"
+        },
+        "price": {
+          "anyOf": [
+            {
+              "gt": 0,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Price"
+        },
+        "fx_base_per_local": {
+          "gt": 0,
+          "title": "Fx Base Per Local",
+          "type": "string"
+        },
+        "price_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Price At"
+        },
+        "fx_at": {
+          "title": "Fx At",
+          "type": "string"
+        },
+        "sector": {
+          "maxLength": 120,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]*$",
+          "title": "Sector",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "instrument",
+        "currency",
+        "quantity",
+        "price",
+        "fx_base_per_local",
+        "price_at",
+        "fx_at",
+        "sector"
+      ],
+      "title": "Position",
+      "type": "object"
+    },
+    "Scenario": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "scenario",
+          "title": "Kind",
+          "type": "string"
+        },
+        "scenario_id": {
+          "maxLength": 120,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]*$",
+          "title": "Scenario Id",
+          "type": "string"
+        },
+        "assumption": {
+          "const": "hypothetical",
+          "title": "Assumption",
+          "type": "string"
+        },
+        "returns_by_instrument": {
+          "maxProperties": 50,
+          "minProperties": 1,
+          "patternProperties": {
+            "^[A-Za-z0-9][A-Za-z0-9_.:/-]*$": {
+              "type": "string"
+            }
+          },
+          "propertyNames": {
+            "maxLength": 120,
+            "minLength": 1
+          },
+          "title": "Returns By Instrument",
+          "type": "object"
+        }
+      },
+      "required": [
+        "kind",
+        "scenario_id",
+        "assumption",
+        "returns_by_instrument"
+      ],
+      "title": "Scenario",
+      "type": "object"
+    }
+  },
+  "anyOf": [
+    {
+      "$ref": "#/$defs/Position"
+    },
+    {
+      "$ref": "#/$defs/Cash"
+    },
+    {
+      "$ref": "#/$defs/History"
+    },
+    {
+      "$ref": "#/$defs/Scenario"
+    }
+  ]
+}

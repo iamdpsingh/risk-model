@@ -1,0 +1,282 @@
+{
+  "schema_version": "fintech-request-v1",
+  "dataset_id": "original-synthetic-software-fixture-v1",
+  "as_of": "2026-12-01T12:00:00Z",
+  "knowledge_mode": "SYSTEM_KNOWN",
+  "records": [
+    {
+      "source_id": "synthetic-1",
+      "published_at": "2026-12-01T12:00:00Z",
+      "captured_at": "2026-12-01T12:00:00Z",
+      "rights": "synthetic",
+      "archived_publication_proven": false,
+      "payload_sha256": "b9fc030ab1d2b25e1a54dbc430d8361d07f22013cb40c1f26366a35247e2fe45",
+      "payload": {
+        "kind": "position",
+        "instrument": "A",
+        "currency": "USD",
+        "quantity": "10",
+        "price": "100",
+        "fx_base_per_local": "1",
+        "price_at": "2026-12-01T12:00:00Z",
+        "fx_at": "2026-12-01T12:00:00Z",
+        "sector": "TECH"
+      }
+    },
+    {
+      "source_id": "synthetic-2",
+      "published_at": "2026-12-01T12:00:00Z",
+      "captured_at": "2026-12-01T12:00:00Z",
+      "rights": "synthetic",
+      "archived_publication_proven": false,
+      "payload_sha256": "275309209f066dd34ba5827a28be66903d9a2764d6e68be1ef267615b879f74d",
+      "payload": {
+        "kind": "cash",
+        "account": "cash",
+        "currency": "USD",
+        "amount": "1000",
+        "fx_base_per_local": "1",
+        "fx_at": "2026-12-01T12:00:00Z"
+      }
+    },
+    {
+      "source_id": "synthetic-3",
+      "published_at": "2026-12-01T12:00:00Z",
+      "captured_at": "2026-12-01T12:00:00Z",
+      "rights": "synthetic",
+      "archived_publication_proven": false,
+      "payload_sha256": "b505933f5cb40fdbb678d1a69d9296f2e0e474bd3427958aaf6ee7d2adfb097c",
+      "payload": {
+        "kind": "returns",
+        "instrument": "A",
+        "observations": [
+          {
+            "start_at": "2026-10-01T12:00:00Z",
+            "end_at": "2026-10-02T12:00:00Z",
+            "simple_return": "-0.05"
+          },
+          {
+            "start_at": "2026-10-02T12:00:00Z",
+            "end_at": "2026-10-03T12:00:00Z",
+            "simple_return": "-0.02"
+          },
+          {
+            "start_at": "2026-10-03T12:00:00Z",
+            "end_at": "2026-10-04T12:00:00Z",
+            "simple_return": "0"
+          },
+          {
+            "start_at": "2026-10-04T12:00:00Z",
+            "end_at": "2026-10-05T12:00:00Z",
+            "simple_return": "0.01"
+          },
+          {
+            "start_at": "2026-10-05T12:00:00Z",
+            "end_at": "2026-10-06T12:00:00Z",
+            "simple_return": "0.03"
+          },
+          {
+            "start_at": "2026-10-06T12:00:00Z",
+            "end_at": "2026-10-07T12:00:00Z",
+            "simple_return": "-0.05"
+          },
+          {
+            "start_at": "2026-10-07T12:00:00Z",
+            "end_at": "2026-10-08T12:00:00Z",
+            "simple_return": "-0.02"
+          },
+          {
+            "start_at": "2026-10-08T12:00:00Z",
+            "end_at": "2026-10-09T12:00:00Z",
+            "simple_return": "0"
+          },
+          {
+            "start_at": "2026-10-09T12:00:00Z",
+            "end_at": "2026-10-10T12:00:00Z",
+            "simple_return": "0.01"
+          },
+          {
+            "start_at": "2026-10-10T12:00:00Z",
+            "end_at": "2026-10-11T12:00:00Z",
+            "simple_return": "0.03"
+          },
+          {
+            "start_at": "2026-10-11T12:00:00Z",
+            "end_at": "2026-10-12T12:00:00Z",
+            "simple_return": "-0.05"
+          },
+          {
+            "start_at": "2026-10-12T12:00:00Z",
+            "end_at": "2026-10-13T12:00:00Z",
+            "simple_return": "-0.02"
+          },
+          {
+            "start_at": "2026-10-13T12:00:00Z",
+            "end_at": "2026-10-14T12:00:00Z",
+            "simple_return": "0"
+          },
+          {
+            "start_at": "2026-10-14T12:00:00Z",
+            "end_at": "2026-10-15T12:00:00Z",
+            "simple_return": "0.01"
+          },
+          {
+            "start_at": "2026-10-15T12:00:00Z",
+            "end_at": "2026-10-16T12:00:00Z",
+            "simple_return": "0.03"
+          },
+          {
+            "start_at": "2026-10-16T12:00:00Z",
+            "end_at": "2026-10-17T12:00:00Z",
+            "simple_return": "-0.05"
+          },
+          {
+            "start_at": "2026-10-17T12:00:00Z",
+            "end_at": "2026-10-18T12:00:00Z",
+            "simple_return": "-0.02"
+          },
+          {
+            "start_at": "2026-10-18T12:00:00Z",
+            "end_at": "2026-10-19T12:00:00Z",
+            "simple_return": "0"
+          },
+          {
+            "start_at": "2026-10-19T12:00:00Z",
+            "end_at": "2026-10-20T12:00:00Z",
+            "simple_return": "0.01"
+          },
+          {
+            "start_at": "2026-10-20T12:00:00Z",
+            "end_at": "2026-10-21T12:00:00Z",
+            "simple_return": "0.03"
+          },
+          {
+            "start_at": "2026-10-21T12:00:00Z",
+            "end_at": "2026-10-22T12:00:00Z",
+            "simple_return": "-0.05"
+          },
+          {
+            "start_at": "2026-10-22T12:00:00Z",
+            "end_at": "2026-10-23T12:00:00Z",
+            "simple_return": "-0.02"
+          },
+          {
+            "start_at": "2026-10-23T12:00:00Z",
+            "end_at": "2026-10-24T12:00:00Z",
+            "simple_return": "0"
+          },
+          {
+            "start_at": "2026-10-24T12:00:00Z",
+            "end_at": "2026-10-25T12:00:00Z",
+            "simple_return": "0.01"
+          },
+          {
+            "start_at": "2026-10-25T12:00:00Z",
+            "end_at": "2026-10-26T12:00:00Z",
+            "simple_return": "0.03"
+          },
+          {
+            "start_at": "2026-10-26T12:00:00Z",
+            "end_at": "2026-10-27T12:00:00Z",
+            "simple_return": "-0.05"
+          },
+          {
+            "start_at": "2026-10-27T12:00:00Z",
+            "end_at": "2026-10-28T12:00:00Z",
+            "simple_return": "-0.02"
+          },
+          {
+            "start_at": "2026-10-28T12:00:00Z",
+            "end_at": "2026-10-29T12:00:00Z",
+            "simple_return": "0"
+          },
+          {
+            "start_at": "2026-10-29T12:00:00Z",
+            "end_at": "2026-10-30T12:00:00Z",
+            "simple_return": "0.01"
+          },
+          {
+            "start_at": "2026-10-30T12:00:00Z",
+            "end_at": "2026-10-31T12:00:00Z",
+            "simple_return": "0.03"
+          },
+          {
+            "start_at": "2026-10-31T12:00:00Z",
+            "end_at": "2026-11-01T12:00:00Z",
+            "simple_return": "-0.05"
+          },
+          {
+            "start_at": "2026-11-01T12:00:00Z",
+            "end_at": "2026-11-02T12:00:00Z",
+            "simple_return": "-0.02"
+          },
+          {
+            "start_at": "2026-11-02T12:00:00Z",
+            "end_at": "2026-11-03T12:00:00Z",
+            "simple_return": "0"
+          },
+          {
+            "start_at": "2026-11-03T12:00:00Z",
+            "end_at": "2026-11-04T12:00:00Z",
+            "simple_return": "0.01"
+          },
+          {
+            "start_at": "2026-11-04T12:00:00Z",
+            "end_at": "2026-11-05T12:00:00Z",
+            "simple_return": "0.03"
+          },
+          {
+            "start_at": "2026-11-05T12:00:00Z",
+            "end_at": "2026-11-06T12:00:00Z",
+            "simple_return": "-0.05"
+          },
+          {
+            "start_at": "2026-11-06T12:00:00Z",
+            "end_at": "2026-11-07T12:00:00Z",
+            "simple_return": "-0.02"
+          },
+          {
+            "start_at": "2026-11-07T12:00:00Z",
+            "end_at": "2026-11-08T12:00:00Z",
+            "simple_return": "0"
+          },
+          {
+            "start_at": "2026-11-08T12:00:00Z",
+            "end_at": "2026-11-09T12:00:00Z",
+            "simple_return": "0.01"
+          },
+          {
+            "start_at": "2026-11-09T12:00:00Z",
+            "end_at": "2026-11-10T12:00:00Z",
+            "simple_return": "0.03"
+          }
+        ],
+        "base_currency": "USD",
+        "return_basis": "base_currency_total_return"
+      }
+    },
+    {
+      "source_id": "synthetic-4",
+      "published_at": "2026-12-01T12:00:00Z",
+      "captured_at": "2026-12-01T12:00:00Z",
+      "rights": "synthetic",
+      "archived_publication_proven": false,
+      "payload_sha256": "af4340ac3dc7612946194cf97fe2077611fe729b5b362b849f5b719430307995",
+      "payload": {
+        "kind": "scenario",
+        "scenario_id": "hypothetical-minus20pct",
+        "assumption": "hypothetical",
+        "returns_by_instrument": {
+          "A": "-0.2"
+        }
+      }
+    }
+  ],
+  "options": {
+    "base_currency": "USD",
+    "confidence": "0.95",
+    "minimum_observations": 30,
+    "mc_paths": 1000,
+    "seed": 7
+  }
+}
