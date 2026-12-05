@@ -1,0 +1,32 @@
+{
+  "id": "QSP-04",
+  "repository_name": "risk-model",
+  "name": "Risk Model",
+  "related_component_ids": [
+    54,
+    53,
+    55,
+    56,
+    59,
+    63,
+    64,
+    52
+  ],
+  "purpose": "Build a standalone portfolio risk measurement and scenario-analysis product with independently verified calculations, explicit uncertainty and reusable versioned outputs.",
+  "inputs": "Timestamped reconciled cash/positions/valuations, currency/FX conventions, source/entitlement snapshots, historical factor/return panels, liquidity/concentration mappings and explicit scenario/horizon/confidence/calibration assumptions.",
+  "outputs": "Exposure/concentration summaries, volatility/covariance and portfolio risk contributions, VaR/expected shortfall under named conventions, stress/liquidity diagnostics, uncertainty/backtest reports, model version/data lineage and machine-readable admissibility warnings.",
+  "core": "Start with transparent exposure and historical risk metrics plus independent small-case accounting. Add declared covariance/factor models, scenario/Monte Carlo methods and model validation with coverage/calibration tests. Risk estimates are not guarantees or execution permission; an independently configured deterministic policy/limit controller remains the admission authority.",
+  "failure": "Missing/stale marks, unsupported FX/units, invalid confidence/horizon, insufficient history, unstable/singular covariance, missing look-through coverage and regime/model drift must be visible and may block qualification. Unknown permissions, integrity failures and stale risk state fail closed for actions.",
+  "acceptance": [
+    "Exact small portfolio exposure and P&L calculations agree with an independent accounting reference; correlated/canceling positions and multiple currencies use declared conventions.",
+    "Historical VaR/ES quantile/tail conventions, confidence and sample counts are explicit; empirical coverage/backtesting and sensitivity are reported without claiming certainty.",
+    "Independent analytical/toy scenario cases and seeded Monte Carlo checks validate conservation, signs, covariance behavior and reproducibility within declared tolerances.",
+    "Unauthorized/future data is excluded before aggregation; missing or stale risk state cannot become an automatic approval or silently zero exposure."
+  ],
+  "first_task": "Define a versioned position/price/FX snapshot contract and implement exact exposure plus historical VaR/ES reference cases with explicit missingness, permission and cutoff tests.",
+  "remote_url": "https://github.com/iamdpsingh/risk-model",
+  "local_path": "/Volumes/Work/Data Engineer Projects/YANTRIKA/risk-model",
+  "implementation_status": "NOT_STARTED",
+  "integration_status": "PLANNED",
+  "plan": "docs/planning/standalone-quant-projects.md#qsp-04"
+}
