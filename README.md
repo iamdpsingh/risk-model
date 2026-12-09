@@ -49,3 +49,7 @@ Exact-decimal signed exposure, cash/NAV, explicit FX and scenario P&L; interval-
 ## Durable private runs
 
 Formal platform component **95**; alias QSP-04. [Workspace guide](docs/WORKSPACE.md) covers private run history, actor-bound idempotency, integrity verification, retention/purge and signed backup/restore. [Current acceptance and remaining work](docs/FINTECH_ACCEPTANCE.md) distinguishes passing local checks from full-product qualification.
+
+## Out-of-sample validation
+
+[Backtest VaR coverage](docs/VAR_COVERAGE.md) using frozen forecasts and realized base-currency losses.

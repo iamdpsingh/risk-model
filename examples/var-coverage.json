@@ -1,0 +1,49 @@
+{
+  "schema_version": "var-coverage-v1",
+  "forecast_id": "synthetic",
+  "base_currency": "USD",
+  "as_of": "2025-01-06T00:00:00+00:00",
+  "confidence": "0.9",
+  "observations": [
+    {
+      "forecast_available_at": "2025-01-01T00:00:00+00:00",
+      "start_at": "2025-01-01T00:00:00+00:00",
+      "end_at": "2025-01-02T00:00:00+00:00",
+      "realized_available_at": "2025-01-02T00:00:00+00:00",
+      "var": "10",
+      "realized_loss": "-1"
+    },
+    {
+      "forecast_available_at": "2025-01-02T00:00:00+00:00",
+      "start_at": "2025-01-02T00:00:00+00:00",
+      "end_at": "2025-01-03T00:00:00+00:00",
+      "realized_available_at": "2025-01-03T00:00:00+00:00",
+      "var": "10",
+      "realized_loss": "10"
+    },
+    {
+      "forecast_available_at": "2025-01-03T00:00:00+00:00",
+      "start_at": "2025-01-03T00:00:00+00:00",
+      "end_at": "2025-01-04T00:00:00+00:00",
+      "realized_available_at": "2025-01-04T00:00:00+00:00",
+      "var": "10",
+      "realized_loss": "11"
+    },
+    {
+      "forecast_available_at": "2025-01-04T00:00:00+00:00",
+      "start_at": "2025-01-04T00:00:00+00:00",
+      "end_at": "2025-01-05T00:00:00+00:00",
+      "realized_available_at": "2025-01-05T00:00:00+00:00",
+      "var": "10",
+      "realized_loss": "12"
+    },
+    {
+      "forecast_available_at": "2025-01-05T00:00:00+00:00",
+      "start_at": "2025-01-05T00:00:00+00:00",
+      "end_at": "2025-01-06T00:00:00+00:00",
+      "realized_available_at": "2025-01-06T00:00:00+00:00",
+      "var": "10",
+      "realized_loss": "7"
+    }
+  ]
+}
